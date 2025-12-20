@@ -1,0 +1,126 @@
+@charset "UTF-8";
+
+.icon {
+  display: inline-block;
+  height: 1em;
+  width: 1em;
+  mask-size: contain;
+  -webkit-mask-size: contain;
+  mask-repeat: no-repeat;
+  -webkit-mask-repeat: no-repeat;
+  mask-position: center;
+  -webkit-mask-position: center;
+}
+
+
+.icon-arrow {
+  mask-image: url(arrow.svg);
+  -webkit-mask-image: url(arrow.svg);
+}
+
+
+
+
+.icon-search{
+    mask-image: url(search.svg);
+  -webkit-mask-image: url(search.svg);
+}
+.icon-star{
+    mask-image: url(star.svg);
+  -webkit-mask-image: url(star.svg);
+}
+.icon-arrow-down{
+      mask-image: url(arrowDown.svg);
+  -webkit-mask-image: url(arrowDown.svg);
+}
+.icon-close{
+      mask-image: url(close.svg);
+  -webkit-mask-image: url(close.svg);
+}
+.icon-user{
+      mask-image: url(user.svg);
+  -webkit-mask-image: url(user.svg);
+}
+.icon-user{
+      mask-image: url(user.svg);
+  -webkit-mask-image: url(user.svg);
+}
+.icon-login{
+      mask-image: url(login.svg);
+  -webkit-mask-image: url(login.svg);
+}
+
+
+.icon-school {
+  mask-image: url(school.svg);
+  -webkit-mask-image: url(school.svg);
+}
+.icon-business {
+  mask-image: url(business.svg);
+  -webkit-mask-image: url(business.svg);
+}
+.icon-mingcute {
+  mask-image: url(mingcute.svg);
+  -webkit-mask-image: url(mingcute.svg);
+}
+.icon-fluent {
+  mask-image: url(fluent.svg);
+  -webkit-mask-image: url(fluent.svg);
+}
+.icon-target-fill {
+  mask-image: url(target-fill.svg);
+  -webkit-mask-image: url(target-fill.svg);
+}
+.icon-event-heart {
+  mask-image: url(event-heart.svg);
+  -webkit-mask-image: url(event-heart.svg);
+}
+.icon-person{
+  mask-image: url(person.svg);
+  -webkit-mask-image: url(person.svg);
+}
+.icon-design{
+  mask-image: url(design.svg);
+  -webkit-mask-image: url(design.svg);
+}
+.icon-round-design{
+    mask-image: url(round-design.svg);
+  -webkit-mask-image: url(round-design.svg);
+}
+.icon-people{
+    mask-image: url(people.svg);
+  -webkit-mask-image: url(people.svg);
+}
+.icon-format-center{
+    mask-image: url(format-center.svg);
+  -webkit-mask-image: url(format-center.svg);
+}
+
+.icon-technology{
+    mask-image: url(technology.svg);
+  -webkit-mask-image: url(technology.svg);
+}
+.icon-health{
+    mask-image: url(health.svg);
+  -webkit-mask-image: url(health.svg);
+}
+.icon-mingcute_time{
+    mask-image: url(mingcute_time.svg);
+  -webkit-mask-image: url(mingcute_time.svg);
+}
+.icon-download{
+    mask-image: url(download.svg);
+  -webkit-mask-image: url(download.svg);
+}
+.icon-edit{
+    mask-image: url(ediit.svg);
+  -webkit-mask-image: url(ediit.svg);
+}
+.icon-stars{
+    mask-image: url(stars.svg);
+  -webkit-mask-image: url(stars.svg);
+}
+.icon-edit2{
+      mask-image: url(edit2.svg);
+  -webkit-mask-image: url(edit2.svg);
+}
